@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@theme {
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+
+  --font-sans: var(--font-sans);
+  --font-heading: var(--font-heading);
+}
+
+:root {
+  /* ===== LIGHT MODE ===== */
+  /* Background: #F3F1E6 (Rice Paper) */
+  --background: 48 33% 93%;
+
+  /* Foreground/Text Primary: #2B2F31 (Sumi Charcoal) */
+  --foreground: 200 7% 18%;
+
+  /* Card/Surface: #F6F7F4 (Cloud White) */
+  --card: 80 14% 96%;
+  --card-foreground: 200 7% 18%;
+
+  --popover: 80 14% 96%;
+  --popover-foreground: 200 7% 18%;
+
+  /* Primary: #3D6B63 (Deep Seiji) */
+  --primary: 166 28% 33%;
+  --primary-foreground: 48 33% 93%;
+
+  /* Secondary: #5F8D7D (Fern) */
+  --secondary: 156 20% 46%;
+  --secondary-foreground: 48 33% 93%;
+
+  /* Accent (Turquoise): #79B8B2 (Canal Turquoise) */
+  --accent: 173 30% 60%;
+  --accent-foreground: 200 7% 18%;
+
+  /* Destructive */
+  --destructive: 0 65% 50%;
+  --destructive-foreground: 48 33% 93%;
+
+  /* Muted: Text Muted #5F6B6A */
+  --muted: 80 10% 90%;
+  --muted-foreground: 170 5% 40%;
+
+  /* Border/Divider: #D6DDD7 */
+  --border: 130 10% 85%;
+  --input: 130 10% 85%;
+  --ring: 166 28% 33%;
+
+  --radius: 0.5rem;
+}
+
+.dark {
+  /* ===== DARK MODE ===== */
+  /* Background: #121617 (Soft Charcoal) */
+  --background: 195 14% 8%;
+
+  /* Foreground/Text Primary: #F3F1E6 (Rice Paper) */
+  --foreground: 48 33% 93%;
+
+  /* Card/Surface: #1E2A28 (Nori Teal) */
+  --card: 168 17% 14%;
+  --card-foreground: 48 33% 93%;
+
+  --popover: 168 17% 14%;
+  --popover-foreground: 48 33% 93%;
+
+  /* Primary: #8FBF9B (Soft Matcha) */
+  --primary: 138 26% 65%;
+  --primary-foreground: 195 14% 8%;
+
+  /* Secondary: #6FB7B6 (Lagoon Turquoise) */
+  --secondary: 179 32% 58%;
+  --secondary-foreground: 195 14% 8%;
+
+  /* Accent (Light Blue): #BFD8EA (Glacier Blue) */
+  --accent: 203 48% 83%;
+  --accent-foreground: 195 14% 8%;
+
+  /* Muted: Text Muted #B9C3C2 */
+  --muted: 168 10% 20%;
+  --muted-foreground: 170 6% 75%;
+
+  /* Destructive */
+  --destructive: 0 62% 30%;
+  --destructive-foreground: 48 33% 93%;
+
+  /* Border/Divider: #2C3A38 */
+  --border: 168 15% 20%;
+  --input: 168 15% 20%;
+  --ring: 138 26% 65%;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
